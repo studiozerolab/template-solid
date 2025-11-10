@@ -20,8 +20,8 @@ import site from "../config/site";
 
   <main id="main">
     <HeroBannerSolid
-      title="This is Solid State (Studio Zero edition)"
-      subtitle="A clean, modular Astro + Tailwind rebuild inspired by HTML5 UP — layout preserved, style made our own."
+      title="Build your business."
+      subtitle="We help small businesses create modern brands, clear messaging, and beautiful websites that convert visitors into customers."
       ctaText="Get Started"
       ctaHref="#contact"
       secondaryText="Learn more"
@@ -32,7 +32,7 @@ import site from "../config/site";
 
     <FeaturesGrid id="features" title="What’s inside" items={features} />
 
-    <ContactCTA id="contact" title="Get in touch" />
+    <ContactCTA id="contact" title="Get in touch" name={site.name} email={site.email} phone={site.phone} />
   </main>
 
   <Footer />

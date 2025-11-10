@@ -1,27 +1,25 @@
 const spotlights = [
   {
-    // image: "/assets/spotlight-01.jpg",
-    image: "https://picsum.photos/1200/800",
-    title: "Spotlight One",
+    image: "/images/spotlight01.jpg",
+    //image: "https://picsum.photos/1200/800",
+    title: "Make a great first impression.",
     body:
-      "Introduce a key product or service with a strong visual and a concise description. Keep the copy focused and benefit-driven.",
-    href: "#",
+      "Your website is often the first interaction customers have with your business. We design clean, mobile-friendly layouts that look great everywhere.",
+    href: "",
   },
   {
-    // image: "/assets/spotlight-02.jpg",
-    image: "https://picsum.photos/1200/800",
-    title: "Spotlight Two",
+    image: "/images/spotlight02.jpeg",
+    title: "Show your work.",
     body:
-      "Alternate the layout at larger breakpoints to create rhythm. Stack vertically on mobile for readability.",
-    href: "#",
+      "Highlight your projects, products, or services with flexible content blocks that make updates simple — no code required.",
+    href: "",
   },
   {
-    // image: "/assets/spotlight-03.jpg",
-    image: "https://picsum.photos/1200/800",
-    title: "Spotlight Three",
+    image: "/images/spotlight03.jpg",
+    title: "Launch and grow.",
     body:
-      "Use consistent image ratios and alt text. For decorative images, leave alt empty and mark as presentation.",
-    href: "#",
+      "Built for real-world small businesses — our templates are fast, secure, and easy to maintain. Launch in days, not weeks.",
+    href: "#contact",
   },
 ];
 
